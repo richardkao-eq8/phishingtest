@@ -34,7 +34,7 @@
 
         .hero {
             text-align: center;
-            padding: 50px 40px 36px;
+            padding: 50px 40px 30px;
         }
 
         .emoji {
@@ -59,10 +59,25 @@
             color: #334155;
         }
 
+        .secret-banner {
+            background: #eff6ff;
+            border: 1px dashed #93c5fd;
+            border-radius: 10px;
+            margin: 0 40px 0;
+            padding: 14px 20px;
+            text-align: center;
+        }
+
+        .secret-banner p {
+            font-size: 14px;
+            color: #1e40af;
+            margin: 0;
+        }
+
         .divider {
             height: 1px;
             background: #e2e8f0;
-            margin: 0 40px;
+            margin: 24px 40px 0;
         }
 
         .tips {
@@ -122,7 +137,7 @@
 
         @media (max-width: 500px) {
             .hero {
-                padding: 36px 24px 28px;
+                padding: 36px 24px 24px;
             }
 
             .emoji {
@@ -137,12 +152,16 @@
                 font-size: 16px;
             }
 
+            .secret-banner {
+                margin: 0 24px 0;
+            }
+
             .tips {
                 padding: 24px 24px 32px;
             }
 
             .divider {
-                margin: 0 24px;
+                margin: 24px 24px 0;
             }
 
             .footer {
@@ -161,6 +180,10 @@
             <p><strong>Richard is disappointed...</strong> but that's okay.</p>
         </div>
 
+        <div class="secret-banner">
+            <p>🤫 <strong>Please keep this test a secret</strong> so that other employees can be tested fairly.</p>
+        </div>
+
         <div class="divider"></div>
 
         <div class="tips">
@@ -170,7 +193,7 @@
                 <span class="tip-icon">🔍</span>
                 <div class="tip-text">
                     <strong>Check the Sender</strong>
-                    <span>Look beyond the display name. Verify the actual email address and domain — attackers use lookalike addresses to trick you.</span>
+                    <span>This test email came from a real internal address &mdash; simulating a hijacked account (Business Email Compromise). In the real world, this happens more often than you'd think. That said, many phishing attempts <em>do</em> come from suspicious external addresses, so always verify the sender regardless.</span>
                 </div>
             </div>
 
@@ -178,7 +201,7 @@
                 <span class="tip-icon">🖱️</span>
                 <div class="tip-text">
                     <strong>Hover Before You Click</strong>
-                    <span>Always hover over links to see the real URL. If it looks odd or doesn't match what you'd expect — don't click it.</span>
+                    <span>Always hover over links to see the real URL. If it looks odd or doesn't match what you'd expect &mdash; don't click it.</span>
                 </div>
             </div>
 
@@ -186,7 +209,7 @@
                 <span class="tip-icon">⏰</span>
                 <div class="tip-text">
                     <strong>Watch for False Urgency</strong>
-                    <span>"Act now!", "Your account will be locked!" — phishing loves pressure. Take a breath and verify before you react.</span>
+                    <span>"Act now!", "Your account will be locked!" &mdash; phishing loves pressure. Take a breath and verify before you react.</span>
                 </div>
             </div>
 
@@ -194,7 +217,7 @@
                 <span class="tip-icon">📎</span>
                 <div class="tip-text">
                     <strong>Don't Trust Unexpected Attachments</strong>
-                    <span>If you weren't expecting a file — especially from an unusual sender — don't open it. Confirm with the sender directly.</span>
+                    <span>If you weren't expecting a file &mdash; especially from an unusual sender &mdash; don't open it. Confirm with the sender directly.</span>
                 </div>
             </div>
 
